@@ -1,2 +1,1 @@
-Pervaya stroka
-Tretya stroka
+Izmenenie v vetke master
